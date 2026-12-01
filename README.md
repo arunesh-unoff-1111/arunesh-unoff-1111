@@ -5,7 +5,62 @@
 ### Building In : AI-ML | Web Engineering | Web3
 
 </div>
+---
 
+## 🛠️ Tech Stack
+
+<table>
+  <thead>
+    <tr>
+      <th width="22%">Domain</th>
+      <th width="78%">Technologies & Core Concepts</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Programming Languages</b></td>
+      <td>Python, JavaScript, TypeScript, SQL, Bash, Git, GitHub</td>
+    </tr>
+    <tr>
+      <td><b>Frontend Engineering</b></td>
+      <td>HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Browser APIs, WebSockets</td>
+    </tr>
+    <tr>
+      <td><b>Backend Engineering</b></td>
+      <td>Python, FastAPI, REST APIs, Authentication & Authorization, Async Programming, File Processing, Background Jobs</td>
+    </tr>
+    <tr>
+      <td><b>Data & Databases</b></td>
+      <td>PostgreSQL, SQL, Redis, Object Storage, Vector Databases, Database Design & Indexing</td>
+    </tr>
+    <tr>
+      <td><b>DevOps & Infrastructure</b></td>
+      <td>Linux, Docker, Docker Compose, Nginx, GitHub Actions, CI/CD, Cloud Deployment, Logging, Monitoring</td>
+    </tr>
+    <tr>
+      <td><b>Machine Learning</b></td>
+      <td>NumPy, Pandas, Matplotlib, Scikit-learn, PyTorch, Statistics & Probability, Model Evaluation</td>
+    </tr>
+    <tr>
+      <td><b>LLM & GenAI</b></td>
+      <td>LLMs, Structured Outputs, Embeddings, Semantic Search, RAG, Tool Calling, Agents, Memory, Evaluation, Guardrails</td>
+    </tr>
+    <tr>
+      <td><b>Computer Vision</b></td>
+      <td>OpenCV, Image & Video Processing, Object Detection, Tracking, Pose Estimation, Segmentation, Action Recognition</td>
+    </tr>
+    <tr>
+      <td><b>Audio ML</b></td>
+      <td>Digital Audio, DSP, FFT, Spectrograms, Pitch, Tempo, Beats, MIDI, Audio Embeddings, Source Separation, Generative Audio</td>
+    </tr>
+    <tr>
+      <td><b>Optimization & Systems</b></td>
+      <td>Graphs, Constraint Satisfaction, Scheduling, Ranking, Recommendation Systems, Applied Optimization</td>
+    </tr>
+  </tbody>
+</table>
+
+---
 <!-- ---
 
 ## 🛢️ Tech Stack
