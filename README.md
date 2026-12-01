@@ -5,8 +5,8 @@
 ### Building In : AI-ML | Web Engineering | Web3
 
 </div>
----
 
+---
 ## 🛠️ Tech Stack
 
 <table>
